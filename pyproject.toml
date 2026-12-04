@@ -19,6 +19,7 @@ authors = [
     { name = "Felipe Ferreira", email = "felipe.ferreira@semobi.pe.gov.br" },
     { name = "Roger Azevedo", email = "roger.azevedo@tpfe.com.br" },
     { name = "Júlia Nascimento Barreto", email = "juliabarreto@gd.seplag.pe.gov.br" },
+    { name = "Hortênsia Nunes Braz de Oliveira", email = "hortensia.nunes@condepefidem.pe.gov.br" },
 ]
 keywords = ["diariodeobras", "construction", "obras", "api", "client"]
 classifiers = [
